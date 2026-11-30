@@ -1,10 +1,10 @@
-# PDF Batch Replace
+# Multi-PDF Find & Replace
 
 Find and replace text across many PDFs at once, for example when a company changes its name. Everything runs offline in one HTML file (about 9 MB, because the OCR engine and English model are included). Nothing is uploaded.
 
 ## Use it
 
-1. Open `index.html` in Chrome, Edge, Firefox or Safari. Double-clicking the file works, and no internet connection is needed.
+1. Go to https://instantsolverlab.github.io/multi-pdf-find-replace/ or download `index.html` and open it in Chrome, Edge, Firefox or Safari. Once it's open, no internet connection is needed.
 2. Add PDFs or a whole folder. Subfolders are included.
 3. Enter what to find and what to replace it with. You can add as many pairs as you need, or import a CSV list.
 4. Click **Find matches** and review every match. A preview shows where each one is on the page. Untick any you want to keep.
@@ -17,7 +17,7 @@ Find and replace text across many PDFs at once, for example when a company chang
 - **Form fields**: values, defaults, choices and tooltips, plus how they look on the page
 - **Bookmarks**
 - **Document properties**: title, author, subject, keywords and XMP metadata
-- **File names** (optional)
+- **File names** (on by default)
 - **Text in images** (optional, OCR): scanned pages, pictures and graphics
 - **Images**: swap any picture for a new one wherever it appears
 
